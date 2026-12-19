@@ -1,0 +1,5 @@
+Enter the file/path of the registration csv file: wrong.csv
+The file wrong.csv was not found.
+Enter the file/path of the registration csv file: registration.csv
+Enter the file/path for the output file: output.txt
+The output file is located at: output.txt
